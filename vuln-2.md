@@ -6,6 +6,7 @@
 **Vulnerability Type**: CWE-22 - Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')  
 **Affected Component**: `/jobs` File Upload Endpoint  
 **Attack Vector**: Remote 
+**Code File**: `src/api/app.py`
 
 ## Vulnerability Description
 
